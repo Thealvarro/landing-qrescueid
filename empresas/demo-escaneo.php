@@ -303,7 +303,7 @@ $workerData = [
 				<p class="text-muted small mb-3"><i class="fas fa-hand-pointer me-2 animate-bounce"></i>Interactúa con
 					las secciones para ver detalles</p>
 				<div class="d-grid gap-2">
-					<a href="https://wa.me/56954751380?text=Hola,%20me%20interesa%20conocer%20mas%20sobre%20QRescueID%20para%20empresas"
+					<a href="https://wa.me/56920832812?text=Hola,%20me%20interesa%20conocer%20mas%20sobre%20QRescueID%20para%20empresas"
 						target="_blank" class="btn btn-primary-yellow"><i class="fab fa-whatsapp me-2"></i>Contacto</a>
 				</div>
 			</div>

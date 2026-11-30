@@ -81,7 +81,7 @@
 
 <body>
 	<!-- WhatsApp Floating Button -->
-	<a href="https://wa.me/56954751380" target="_blank" class="whatsapp-float" data-bs-toggle="tooltip"
+	<a href="https://wa.me/56920832812" target="_blank" class="whatsapp-float" data-bs-toggle="tooltip"
 		title="Hablar con un especialista">
 		<i class="fab fa-whatsapp"></i>
 	</a>
@@ -341,7 +341,7 @@
 					</h3>
 					<div class="mt-5">
 						<h2 class="section-heading mb-4">Lleve su gestión de seguridad al siguiente nivel</h2>
-						<a href="https://wa.me/56954751380?text=Hola,%20quisiera%20agendar%20una%20consultoria%20sobre%20QRescueID%20para%20empresas"
+						<a href="https://wa.me/56920832812?text=Hola,%20quisiera%20agendar%20una%20consultoria%20sobre%20QRescueID%20para%20empresas"
 							target="_blank" class="btn btn-primary-yellow btn-lg px-5"><i
 								class="fab fa-whatsapp me-2"></i>Hablar con un consultor</a>
 					</div>

@@ -26,7 +26,7 @@
 
 <body>
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/56954751380" target="_blank" class="whatsapp-float" data-bs-toggle="tooltip"
+    <a href="https://wa.me/56920832812" target="_blank" class="whatsapp-float" data-bs-toggle="tooltip"
         title="Habla con nosotros">
         <i class="fab fa-whatsapp"></i>
     </a>
@@ -86,7 +86,7 @@
 
                 <!-- WhatsApp Action (Priority) -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-                    <a href="https://wa.me/56954751380?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20QRescueID%20para%20empresas"
+                    <a href="https://wa.me/56920832812?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20QRescueID%20para%20empresas"
                         target="_blank"
                         class="card action-card bg-success text-white text-decoration-none h-100 border-0 shadow-lg text-center p-4">
                         <div class="card-body d-flex flex-column align-items-center justify-content-center">

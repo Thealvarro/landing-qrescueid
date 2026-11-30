@@ -32,8 +32,8 @@ export const VENDEDOR = {
   rut: '77.154.424-K',
   domicilio: 'Antonio Bellet 193, oficina 1210, Providencia, Santiago, Chile',
   correo: 'qrescueid@gmail.com',
-  whatsapp: '+56 9 5475 1380',
-  whatsappUrl: 'https://wa.me/56954751380',
+  whatsapp: '+56 9 2083 2812',
+  whatsappUrl: 'https://wa.me/56920832812',
 };
 export const textoDespachoPreventa = () =>
   PREVENTA.despachoDesde ? `Despacho desde el ${fechaLarga(PREVENTA.despachoDesde)}` : 'Fecha de despacho por confirmar vía email';

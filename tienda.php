@@ -25,7 +25,7 @@
 
 <body>
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/56954751380" target="_blank" class="whatsapp-float" data-bs-toggle="tooltip"
+    <a href="https://wa.me/56920832812" target="_blank" class="whatsapp-float" data-bs-toggle="tooltip"
         title="Habla con nosotros">
         <i class="fab fa-whatsapp"></i>
     </a>
