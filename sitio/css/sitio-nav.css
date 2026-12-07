@@ -20,6 +20,8 @@
 .snav-links a:hover { color: var(--ink); background: rgba(15,23,42,.05); }
 .snav-links a[aria-current="page"] { color: var(--ink); background: rgba(15,23,42,.06); font-weight: 600; }
 .snav-end { display: flex; align-items: center; gap: 6px; }
+.snav-login { padding: 10px 13px; border-radius: 999px; font-size: 15px; font-weight: 500; color: #475569; letter-spacing: -0.01em; transition: color .2s, background-color .2s; white-space: nowrap; }
+.snav-login:hover { color: var(--ink); background: rgba(15,23,42,.05); }
 .snav-menu { display: none; width: 44px; height: 44px; border: 0; border-radius: 999px; background: rgba(15,23,42,.05); color: var(--ink); place-items: center; cursor: pointer; font-size: 22px; }
 .snav-menu .ic-x { display: none; }
 .snav[data-open] .snav-menu .ic-m { display: none; }
@@ -83,7 +85,7 @@ body > main { flex: 1 0 auto; }
 @media (max-width: 760px) {
   .snav { height: 58px; padding: 0 7px 0 18px; }
   .snav-logo img { height: 23px; }
-  .snav-cta { display: none; }
+  .snav-cta, .snav-login { display: none; }
   .sfoot-in { grid-template-columns: 1fr; }
   .sfoot-cols { flex-wrap: wrap; gap: 24px 48px; }
   .wa-float { width: 54px; height: 54px; font-size: 28px; }

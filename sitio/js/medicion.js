@@ -142,6 +142,6 @@ document.addEventListener('click', e => {
   if (!a) return;
   const href = a.getAttribute('href');
   if (/^https:\/\/wa\.me\//.test(href)) track('Contact', { content_name: 'WhatsApp' });
-  else if (href.startsWith('https://plataforma.qrescueid.app/auth')) track('Lead', { content_name: 'Crear cuenta' });
+  else if (href.startsWith('https://plataforma.qrescueid.app/auth?mode=register')) track('Lead', { content_name: 'Crear cuenta' });
   if (a.dataset.cta) trackCustom('ClicCTA', { ubicacion: a.dataset.cta });
 }, { capture: true });
