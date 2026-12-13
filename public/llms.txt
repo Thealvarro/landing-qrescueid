@@ -1,0 +1,38 @@
+# QRescueID
+
+> QRescueID es un identificador de emergencia con código QR y chip NFC que se adhiere al casco de moto o bicicleta. En una emergencia, quien ayuda lo escanea con cualquier celular y ve la ficha médica y los contactos de emergencia de la persona, sin descargar ninguna app. Marca chilena, se vende solo en Chile. Servicio de Soluciones Informáticas Cofre SpA, Providencia, Santiago.
+
+Datos clave:
+- El identificador físico tiene código QR, chip NFC NTAG 213 y adhesivo 3M resistente al agua y al calor
+- Tamaños: Moto 7 × 2,5 cm y Bicicleta 6 × 2 cm
+- La ficha muestra nombre, grupo sanguíneo, alergias, medicamentos y teléfonos de contactos de emergencia
+- Los datos se editan desde la plataforma web y el identificador siempre apunta a la ficha actualizada
+- Planes: Free (gratis, 1 contacto de emergencia), Pro ($2.500 CLP al mes, hasta 2 contactos, aviso de ubicación por correo) y Premium ($4.500 CLP al mes, hasta 4 contactos, archivos médicos, ficha traducida para viajes)
+- Despacho a todo Chile por Blue Express, pago con Webpay Plus o Mercado Pago
+- Los pedidos se despachan en 1 día hábil desde que se confirma el pago
+- Retracto dentro de 10 días si no se ha usado, pegado ni activado, y garantía legal de 6 meses
+
+## Producto
+
+- [QR para casco de moto y bicicleta](https://qrescueid.app/): qué es, cómo funciona en tres pasos y preguntas frecuentes
+- [Tienda](https://qrescueid.app/tienda/): productos, valores de despacho por región, tamaños, pagos, retracto y garantía
+- [QRescueID Físico](https://qrescueid.app/tienda/qrescueid-fisico/): un identificador con QR y NFC, $19.990 CLP
+- [Kit Premium](https://qrescueid.app/tienda/kit-premium/): dos identificadores más 2 meses de Plan Premium, $36.990 CLP
+- [Planes y precios](https://qrescueid.app/planes/): qué incluye cada plan, Free, Pro y Premium
+
+## Empresas
+
+- [QRescueID Empresas](https://qrescueid.app/empresas/): la ficha de emergencia de cada trabajador en el casco, con una plataforma centralizada para la empresa
+
+## Guías
+
+- [Qué hacer en caso de accidente de moto](https://qrescueid.app/guias/que-hacer-en-caso-de-accidente-de-moto/): los pasos clave, números de emergencia en Chile (131, 132, 133) y qué no hacer
+- [Protección para motociclistas](https://qrescueid.app/guias/proteccion-para-motociclistas/): equipo de seguridad esencial, del casco certificado a la identificación de emergencia
+- [Prevención de riesgos laborales](https://qrescueid.app/guias/prevencion-de-riesgos-laborales/): tipos de riesgos, Ley 16.744 y cómo gestionarla en una empresa
+
+## Optional
+
+- [Contacto](https://qrescueid.app/contacto/): WhatsApp, llamada agendada o correo
+- [Política de privacidad](https://qrescueid.app/privacidad/): qué datos personales y de salud se tratan y cómo se protegen
+- [Términos y condiciones](https://qrescueid.app/terminos/): cuentas, planes, cancelación y productos físicos
+- [Cómo eliminar tu cuenta](https://qrescueid.app/eliminar-cuenta/): pasos desde la app o por correo, qué se borra y qué se conserva
