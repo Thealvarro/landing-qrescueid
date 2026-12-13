@@ -9,7 +9,7 @@ export const MAX_CANTIDAD = 5;
 // "Fecha de despacho por confirmar vía email".
 // `hasta`: último día de la preventa (inclusive). Pasada esa fecha, según el reloj del navegador, la interfaz
 // se comporta como si `activa` fuera false, sin tocar el flag.
-export const PREVENTA = { activa: true, despachoDesde: '2026-12-07', hasta: '2026-12-07' };
+export const PREVENTA = { activa: false, despachoDesde: '2026-12-07', hasta: '2026-12-07' };
 // Instante absoluto en que termina la preventa: fin del 7 de diciembre en Chile continental (UTC−3 en diciembre).
 // Única fuente para el contador y para preventaActiva(): cambian exactamente al mismo tiempo, sin importar la
 // zona horaria del navegador.
