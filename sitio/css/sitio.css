@@ -211,6 +211,7 @@ h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
 .phero-center .phero-ctas { justify-content: center; }
 .meta { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 14px; font-weight: 520; color: #64748b; }
 .meta .ic { color: #0f9f6e; }
+.meta + .meta { display: flex; margin-top: 8px; }
 
 /* ---------- Tarjetas y fichas ---------- */
 .pcard { position: relative; overflow: hidden; border-radius: var(--card-r); padding: clamp(26px, 2.6vw, 40px); }
