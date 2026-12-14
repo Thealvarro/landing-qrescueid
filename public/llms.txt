@@ -22,7 +22,7 @@ Datos clave:
 
 ## Empresas
 
-- [QRescueID Empresas](https://qrescueid.app/empresas/): la ficha de emergencia de cada trabajador en el casco, con una plataforma centralizada para la empresa
+- [QRescueID Empresas](https://qrescueid.app/empresas/): software de prevención de riesgos para empresas en Chile. Cada trabajador lleva un identificador QR/NFC de uso industrial en su casco y al escanearlo se ve su ficha médica de emergencia, sus contactos, los EPP asignados con su historial de recambio, sus cursos, certificaciones y habilitaciones con fecha de vencimiento, y su estado de cumplimiento. La empresa lo administra todo desde una plataforma centralizada
 
 ## Guías
 
