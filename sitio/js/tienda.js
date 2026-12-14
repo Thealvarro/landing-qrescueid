@@ -1,6 +1,7 @@
 // Tienda, fichas de producto y carro.html. Todo el texto dinámico va con textContent.
 import { CATALOGO, TAMANOS, preventaActiva, precioVigente, EXPLICACION_TAMANOS, varianteKit, pesos } from './tienda-datos.js';
 import { track } from './medicion.js';
+import { pintarRegalos } from './regalo.js';
 import { agregar, resumen, pintarLista, vacio, selector, el, icono, confirmarAgregado } from './carro.js';
 
 // ---------- Pastillas de tamaño (radio accesible) ----------
@@ -129,6 +130,10 @@ if (pdp) {
     zona.scrollIntoView({ block: 'center', behavior: 'smooth' });
     zona.querySelector('input:not(:checked)')?.focus({ preventScroll: true });
   };
+
+  // Regalo del pedido, bajo el tamaño (solo si queda stock)
+  const cajaRegalo = document.getElementById('regalos');
+  if (cajaRegalo) pintarRegalos(cajaRegalo).then(hay => { document.getElementById('regaloBox').hidden = !hay; });
 
   let cantidad = 1;
   const caja = selector(1, v => { cantidad = v; }, 'Cantidad');

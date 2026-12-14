@@ -101,6 +101,13 @@ export const CATALOGO = {
 // Combina los dos tamaños del kit en su variante (normalizada)
 export const varianteKit = (a, b) => (a === b ? `${a}-${b}` : 'moto-bici');
 
+// ---------- Regalo en el checkout (uno por pedido, gratis) ----------
+// El stock real viene de la base (store_gifts, vía tienda-crear-pedido); este número solo se usa fuera de producción.
+export const REGALOS = [
+  { id: 'lanyard', nombre: 'Lanyard QRescue', detalle: 'Cinta para colgar tu credencial o tus llaves', img: '/img/tienda/regalo-lanyard.jpg', stock: 2 },
+  { id: 'destapador', nombre: 'Destapador QRescue', detalle: 'Llavero destapador de aluminio', img: '/img/tienda/regalo-destapador.jpg', stock: 10 },
+];
+
 export const pesos = n => '$' + n.toLocaleString('es-CL');
 
 // ---------- Precio vigente ----------

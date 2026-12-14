@@ -10,6 +10,7 @@
 //   tienda-crear-pedido y a store_order_items antes de abrir la tienda, o el pedido no guardará el tamaño.
 // - Todo texto dinámico va con textContent.
 import { pesos, preventaActiva, fechaDespachoPreventa } from './tienda-datos.js';
+import { pintarRegalos, leerRegalo } from './regalo.js';
 import { REGIONES, textoPlazo } from './despacho-datos.js';
 import { COMUNAS } from './comunas-datos.js';
 import { resumen, pintarLista, vacio } from './carro.js';
@@ -180,6 +181,11 @@ botonCupon.addEventListener('click', () => {
 // Enter en el campo aplica el cupón en vez de enviar el formulario
 campoCupon.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); botonCupon.click(); } });
 campoCupon.addEventListener('input', () => { if (!errCupon.hidden) estadoCupon(); });
+
+// ---------- Regalo (se elige en la ficha del producto; aquí se ve marcado y se puede cambiar) ----------
+const pintarRegalo = async (forzar = false) => { $('secRegalo').hidden = !(await pintarRegalos($('regalos'), { forzar })); };
+addEventListener('regalo:cambio', () => pintarRegalo());
+pintarRegalo();
 
 // ---------- Región → comuna ----------
 function llenarComunas() {
@@ -352,12 +358,15 @@ form.addEventListener('submit', async e => {
           // OJO: el servidor todavía no recibe ni guarda este campo (hoy ignora los campos de más).
           atribucion: atribucion(),
           ...(cupon ? { cupon: cupon.codigo } : {}),
+          ...(leerRegalo() ? { regalo: leerRegalo() } : {}),
         }),
       });
     } catch { throw new Error('No pudimos conectarnos. Revisa tu conexión e intenta de nuevo.'); }
     const data = await res.json().catch(() => ({}));
     // Cupón rechazado al crear el pedido (por ejemplo, venció o se usó entretanto): se quita del resumen
     if (!res.ok && typeof data.cupon === 'string') quitarCupon(typeof data.error === 'string' ? data.error : '');
+    // El regalo se agotó entretanto: se vuelve a pedir el stock para que elija otro o siga sin regalo
+    if (!res.ok && data.regalo === 'agotado') await pintarRegalo(true);
     if (!res.ok) throw new Error(typeof data.error === 'string' ? data.error : 'No pudimos crear tu pedido. Intenta de nuevo.');
     let destino;
     try { destino = new URL(data.url); } catch {}

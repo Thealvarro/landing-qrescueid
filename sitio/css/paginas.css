@@ -457,3 +457,24 @@
   .pv-card { margin-top: 20px; padding: 14px 14px 12px; gap: 10px; }
   .pdp-info .buy { margin-top: 22px; }
 }
+
+/* ---------- Regalo del pedido (ficha del producto y checkout) ---------- */
+.regalo { display: grid; gap: 10px; }
+.regalo-t { margin: 0; display: flex; justify-content: space-between; gap: 10px; font-size: 15px; font-weight: 650; color: var(--ink); }
+.regalo-t span { font-weight: 450; color: #64748b; font-size: 14px; }
+.regalos { display: grid; gap: 8px; }
+.regalo-o { position: relative; cursor: pointer; }
+.regalo-o input { position: absolute; opacity: 0; }
+.regalo-c { position: relative; display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: 12px; padding: 10px 14px 10px 44px; border-radius: 14px; border: 1.5px solid #e2e8f0; background: #fff; transition: border-color .2s, box-shadow .2s; }
+.regalo-c::before { content: ''; position: absolute; left: 14px; top: 50%; margin-top: -9px; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #cbd5e1; background: #fff; }
+.regalo-o input:checked + .regalo-c { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.regalo-o input:checked + .regalo-c::before { border: 6px solid var(--ink); }
+.regalo-o input:focus-visible + .regalo-c { box-shadow: 0 0 0 4px rgba(15,23,42,.15); }
+.regalo-img { width: 52px; height: 52px; border-radius: 10px; object-fit: cover; background: #f1f5f9; }
+.regalo-txt { display: grid; gap: 2px; }
+.regalo-txt b { font-size: 15px; font-weight: 650; color: var(--ink); }
+.regalo-txt small { font-size: 13px; color: #64748b; line-height: 1.35; }
+.regalo-sin { grid-column: 1 / 3; min-height: 32px; align-content: center; }
+.regalo-fin { display: grid; justify-items: end; gap: 2px; }
+.regalo-gratis { font-size: 13px; font-weight: 650; color: #15803d; white-space: nowrap; }
+.regalo-quedan { font-size: 13px; font-weight: 650; color: #b45309; white-space: nowrap; }
