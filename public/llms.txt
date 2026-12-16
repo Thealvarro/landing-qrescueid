@@ -6,7 +6,7 @@ Datos clave:
 - El identificador físico tiene código QR, chip NFC NTAG 213 y adhesivo 3M resistente al agua y al calor
 - Tamaños: Moto 7 × 2,5 cm y Bicicleta 6 × 2 cm
 - La ficha muestra nombre, grupo sanguíneo, alergias, medicamentos y teléfonos de contactos de emergencia
-- Los datos se editan desde la plataforma web y el identificador siempre apunta a la ficha actualizada
+- Los datos se editan desde la plataforma web o la app para Android, disponible en Google Play, y el identificador siempre apunta a la ficha actualizada
 - Planes: Free (gratis, 1 contacto de emergencia), Pro ($2.500 CLP al mes, hasta 2 contactos, aviso de ubicación por correo) y Premium ($4.500 CLP al mes, hasta 4 contactos, archivos médicos, ficha traducida para viajes)
 - Despacho a todo Chile por Blue Express, pago con Webpay Plus o Mercado Pago
 - Los pedidos se despachan en 1 día hábil desde que se confirma el pago
